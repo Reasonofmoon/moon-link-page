@@ -1,0 +1,12 @@
+# ===== 🔐 보안 =====
+.env
+.env.*
+!.env.example
+*secret*
+*apikey*
+
+# ===== 💻 시스템 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
